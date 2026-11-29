@@ -19,14 +19,11 @@ rclcpp_components_register_node(${PROJECT_NAME}
   EXECUTABLE system_monitor_node
 )
 
-install(
-  DIRECTORY include/
-  DESTINATION include
-)
-
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
   ament_lint_auto_find_test_dependencies()
 endif()
 
-ament_auto_package()
+ament_auto_package(
+  USE_SCOPED_HEADER_INSTALL_DIR
+)

@@ -1,5 +1,4 @@
 /.vscode
-/pub_image.py
 /README.md
 build/
 install/
@@ -11,9 +10,7 @@ Makefile
 *.so
 *.a
 *.out
-docker/
 COLCON_IGNORE
-docker-compose.yml
 logs/
 recordings/
 saved_green_dots/
